@@ -1,0 +1,12 @@
+id: system-id
+name: ""
+type: other  # hvac | electrical | plumbing_supply | plumbing_waste | plumbing_gas | envelope | structural | security | network | landscape | other
+description: ""
+status: unknown  # known | partial | unknown
+components: []
+rooms_served: []
+issues: []
+last_reviewed: null
+notes: ""
+created_at: ""
+updated_at: ""

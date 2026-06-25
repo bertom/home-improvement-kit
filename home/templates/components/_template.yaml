@@ -1,0 +1,18 @@
+id: component-id
+name: ""
+category: other  # appliance | fixture | structural | envelope | hvac | electrical | plumbing | finish | hardware | safety | other
+located_in: null  # room id
+part_of: null  # system id
+manufacturer: ""
+model: ""
+serial_number: ""
+install_date: null
+warranty_expires: null
+expected_lifespan_years: null
+condition: unknown  # excellent | good | fair | poor | unknown
+specifications: {}
+maintenance_records: []
+issues: []
+notes: ""
+created_at: ""
+updated_at: ""

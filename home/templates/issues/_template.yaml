@@ -1,0 +1,19 @@
+id: issue-id
+title: ""
+description: ""
+severity: medium  # critical | high | medium | low | cosmetic
+urgency: monitor  # immediate | soon | planned | monitor
+status: open  # open | investigating | planned | resolved | wont_fix
+linked_to:
+  component: null
+  system: null
+  room: null
+symptoms: []
+hypothesis: ""
+root_cause: ""
+projects: []
+resolved_by: null
+resolved_at: null
+notes: ""
+created_at: ""
+updated_at: ""

@@ -1,0 +1,21 @@
+id: maint-YYYY-MM-DD-short-title
+date: ""  # YYYY-MM-DD
+title: ""
+description: ""
+type: preventive  # repair | replacement | inspection | service | upgrade | preventive
+performed_by: self  # self | contractor | mixed
+contractor: ""
+components: []
+systems: []
+rooms: []
+project: null
+parts_used: []
+cost:
+  amount: null
+  currency: USD
+outcome: success  # success | partial | failed | deferred
+follow_up: ""
+photos: []
+notes: ""
+created_at: ""
+updated_at: ""

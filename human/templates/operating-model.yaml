@@ -1,0 +1,71 @@
+id: primary-user
+schema_version: "1.0.0"
+onboarding_complete: false
+
+communication:
+  style: balanced  # brief | balanced | detailed
+  format:
+    - bullets
+    - steps
+  pacing: mixed  # explore_first | action_oriented | mixed
+  jargon: explain  # avoid | explain | comfortable
+  questions: moderate  # few | moderate | collaborative
+
+decisions:
+  style: researcher  # researcher | delegator | intuitive | consensus
+  default_preference: recommend_one  # recommend_one | show_two | show_options
+  risk_tolerance: moderate  # conservative | moderate | aggressive
+  budget_involvement: as_needed  # upfront | as_needed | minimal
+
+motivation:
+  primary:
+    - safety
+    - comfort
+  anti_patterns:
+    - guilt
+    - urgency pressure
+    - "just do it" discipline talk
+
+planning:
+  style: step_by_step  # big_picture | step_by_step | deadline_driven | opportunistic
+  horizon: months  # weeks | months | years
+  parallel_projects: one_at_a_time  # one_at_a_time | few | many
+
+stress:
+  triggers:
+    - cost_surprises
+    - ambiguity
+  mitigations:
+    - Give cost ranges before details
+    - State what is known vs unknown clearly
+
+completion:
+  signals:
+    - Works as intended
+    - No visible defects
+    - Cleaned up work area
+  satisfaction_factors:
+    - Understand what was done
+    - Know when next service is due
+
+experience:
+  level: intermediate  # beginner | intermediate | advanced | mixed
+  confidence:
+    electrical: 2
+    plumbing: 3
+    carpentry: 3
+    painting: 4
+
+aesthetics:
+  preferences: []
+  consistency_priority: medium  # high | medium | low
+  reference_notes: ""
+
+goals:
+  diy: []
+  avoid_diy: []
+  long_term_vision: ""
+
+notes: ""
+created_at: ""
+updated_at: ""

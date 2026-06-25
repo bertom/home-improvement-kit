@@ -1,0 +1,18 @@
+id: room-id
+name: ""
+floor: 0
+type: other  # kitchen | bathroom | bedroom | living | dining | hallway | utility | garage | basement | attic | office | exterior | other
+dimensions:
+  length_m: null
+  width_m: null
+  height_m: null
+components: []
+systems: []
+issues: []
+finishes:
+  walls: ""
+  floor: ""
+  ceiling: ""
+notes: ""
+created_at: ""
+updated_at: ""

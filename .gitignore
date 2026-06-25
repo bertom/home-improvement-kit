@@ -1,0 +1,30 @@
+# Local tooling
+.specstory/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+*.swp
+*.swo
+
+# Private home data (if developing twin in same repo — prefer separate repo)
+# Uncomment if you keep twin here locally:
+# home/home.yaml
+# home/rooms/
+# home/systems/
+# home/components/
+# home/issues/
+# home/projects/
+# home/maintenance/
+# human/operating-model.yaml
+
+# Session notes
+.hik/sessions/
+
+# Secrets
+.env
+*.pem
+credentials.*

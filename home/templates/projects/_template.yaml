@@ -1,0 +1,26 @@
+id: project-id
+title: ""
+description: ""
+status: draft  # draft | planning | approved | in_progress | blocked | completed | cancelled
+priority: medium  # high | medium | low
+type: repair  # repair | upgrade | renovation | maintenance | cosmetic
+rooms: []
+systems: []
+components: []
+issues: []
+agents: []
+phases: []
+decisions: []
+tasks: []
+budget:
+  estimated: null
+  actual: null
+  currency: USD
+outcome: ""
+maintenance_records: []
+started_at: null
+completed_at: null
+archived_at: null
+notes: ""
+created_at: ""
+updated_at: ""

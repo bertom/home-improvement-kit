@@ -1,0 +1,18 @@
+id: my-home
+schema_version: "1.0.0"
+name: ""
+house_type: detached  # detached | semi_detached | terraced | apartment | condo | cottage | other
+year_built: null
+square_meters: null
+stories: null
+construction: ""
+climate_zone: ""
+occupancy: primary  # primary | secondary | rental
+onboarding_complete: false
+onboarding_date: null
+budget_philosophy: unsure  # minimize_cost | value_focused | quality_first | phased_investment | unsure
+tools_owned: []
+renovation_history: []
+notes: ""
+created_at: ""  # ISO 8601
+updated_at: ""
